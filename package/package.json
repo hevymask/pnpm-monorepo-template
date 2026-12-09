@@ -1,0 +1,9 @@
+{
+  "name": "pnpm-monorepo-template-package",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}

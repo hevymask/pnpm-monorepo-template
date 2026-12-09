@@ -1,0 +1,7 @@
+{
+  "name": "pnpm-monorepo-template-main",
+  "type": "module",
+  "dependencies": {
+    "pnpm-monorepo-template-package": "workspace:*"
+  }
+}
