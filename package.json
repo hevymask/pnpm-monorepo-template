@@ -1,15 +1,12 @@
 {
-  "name": "pnpm-monorepo-template",
+  "name": "<your-project-name>",
   "private": true,
   "type": "module",
   "scripts": {
-    "main": "pnpm --filter pnpm-monorepo-template-main"
+    "<your-main-project-name>": "pnpm --filter <your-project-name>-<your-main-project-name>"
   },
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "^12.0.0",
-      "onFail": "download"
-    }
+  "engines": {
+    "node": "*",
+    "pnpm": "*"
   }
 }
